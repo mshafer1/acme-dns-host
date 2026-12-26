@@ -51,7 +51,7 @@ services:
       start_period: 5s
 
   web:
-    image: nginx:1.30.7-alpine3.24-slim@sha256:8c950211a641ec5b23f265450517001f6bcca533666120ebe36cb4cff3d00a55
+    image: nginx:1.31.11-alpine3.24-slim@sha256:16e1ee2677b0d3bd86f318c5d92e53e77fd84ee60a51313f712b805367059865
     ports:
       - "${WEB_PORT_PREFIX}80:80"
     restart: unless-stopped
